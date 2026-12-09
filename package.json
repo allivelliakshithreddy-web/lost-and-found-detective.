@@ -1,0 +1,13 @@
+{
+  "name": "lost-and-found-detective",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Lost & Found Detective - AI-Powered Autonomous Campus Lost & Found Recovery Platform",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test"
+  }
+}

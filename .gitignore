@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+backend/.env
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+backend/src/uploads/*
+!backend/src/uploads/demo-*.svg

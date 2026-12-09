@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+    <rect width="400" height="280" fill="#0f172a"/>
+    <rect x="125" y="62" width="150" height="156" rx="42" fill="#f8fafc" stroke="#38bdf8" stroke-width="4"/>
+    <line x1="125" y1="112" x2="275" y2="112" stroke="#cbd5e1" stroke-width="3"/>
+    <circle cx="200" cy="134" r="5" fill="#22c55e"/>
+    <rect x="150" y="158" width="100" height="32" rx="10" fill="#1e293b"/>
+    <text x="166" y="179" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="11" font-weight="bold">CASE + PODS</text>
+  </svg>

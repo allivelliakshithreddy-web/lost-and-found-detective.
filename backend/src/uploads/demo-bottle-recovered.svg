@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+    <rect width="400" height="280" fill="#0f172a"/>
+    <rect x="172" y="38" width="56" height="26" rx="6" fill="#334155"/>
+    <rect x="155" y="64" width="90" height="176" rx="22" fill="#0284c7" stroke="#38bdf8" stroke-width="3"/>
+    <rect x="165" y="118" width="70" height="44" rx="8" fill="#0f172a" opacity="0.5"/>
+    <text x="174" y="145" fill="#e0f2fe" font-family="Arial,sans-serif" font-size="12" font-weight="bold">HYDRO</text>
+  </svg>
