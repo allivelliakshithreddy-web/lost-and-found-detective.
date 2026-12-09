@@ -1,0 +1,13 @@
+[build]
+  # The deployable web app is the Vite + React frontend in /frontend.
+  base = "frontend"
+  # Install deps (including devDependencies like typescript/vite) before building.
+  command = "npm ci --include=dev && npm run build"
+  # Relative to the base directory -> frontend/dist
+  publish = "dist"
+
+# Client-side routing (React Router BrowserRouter): serve index.html for app routes.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
